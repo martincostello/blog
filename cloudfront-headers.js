@@ -3,7 +3,7 @@
 
 'use strict';
 
-exports.handler = (event, context, callback) => {
+exports.handler = async (event) => {
   const response = event.Records[0].cf.response;
   const headers = response.headers;
 
@@ -31,5 +31,5 @@ exports.handler = (event, context, callback) => {
     headers[header.key] = [header];
   });
 
-  callback(null, response);
+  return response;
 };

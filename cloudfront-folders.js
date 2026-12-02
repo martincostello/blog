@@ -3,7 +3,7 @@
 
 'use strict';
 
-exports.handler = (event, context, callback) => {
+exports.handler = async (event) => {
   const request = event.Records[0].cf.request;
   const indexOfDot = request.uri.lastIndexOf('.');
 
@@ -18,5 +18,5 @@ exports.handler = (event, context, callback) => {
     request.uri = path;
   }
 
-  callback(null, request);
+  return request;
 };

@@ -37,7 +37,7 @@
     "format-check": "prettier --check **/*.js",
     "install-browsers": "npx playwright install --with-deps chromium",
     "serve": "hugo server",
-    "test": "npx playwright test"
+    "test": "node --test cloudfront-tests.js && npx playwright test"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
