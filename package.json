@@ -42,6 +42,6 @@
   "devDependencies": {
     "@playwright/test": "1.65.2",
     "@types/node": "26.6.11",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   }
 }
