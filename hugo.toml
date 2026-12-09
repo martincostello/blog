@@ -1,14 +1,15 @@
 baseURL = "https://blog.martincostello.com/"
-cleanDestinationDir = true
 disableKinds = ["section", "taxonomy", "term"]
 enableGitInfo = true
 ignoreErrors = ["error-disable-taxonomy"]
 panicOnWarning = true
-languageCode = "en-gb"
+locale = "en-gb"
 title = "Martin Costello's Blog"
 
 [build]
   writeStats = true
+  [build.cleanDestinationDir]
+    enable = true
 
 [params]
   analyticsId = "G-XJFV74HRL6"
