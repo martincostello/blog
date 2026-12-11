@@ -1,4 +1,4 @@
-<meta property="og:description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ with .Title }}{{ . }}{{ else }}{{ .Site.Params.blogTitle }}{{ end }}{{ end }}" />
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Title }}{{ . }}{{ else }}{{ .Site.Params.blogTitle }}{{ end }}{{ end }}" />
 {{- $og_image := "" -}}
 {{- if .Params.cdnImage -}}
     {{- $og_image = printf "https://%s/blog_%s" .Site.Params.cdnDomain .Params.cdnImage -}}

@@ -4,7 +4,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta property="author" content="{{ .Site.Params.blogAuthor }}" />
     <meta name="copyright" content="&copy; {{ .Site.Params.blogAuthor }} 2014-{{ now.Format "2006" }}" />
-    <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ with .Title }}{{ . }}{{ else }}{{ .Site.Params.blogTitle }}{{ end }}{{ end }}" />
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Title }}{{ . }}{{ else }}{{ .Site.Params.blogTitle }}{{ end }}{{ end }}" />
     <meta name="language" content="en" />
     <meta name="theme-color" content="#ffffff" />
     {{- $keywords := slice -}}
